@@ -10,3 +10,5 @@
 É quando apenas uma entidade conhece a coutra 
 # Bidirecional
 É quando todas as entidades estão envolvidas o mapeamento ocorre de forma biderecional como a palavra diz 
+
+Adicionamos o atributo mappedby na entydade não dominante  
